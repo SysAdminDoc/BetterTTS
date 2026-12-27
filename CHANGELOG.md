@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Cross-Origin Storage detection now looks for `getFileHandle()`, the method's new name in the proposal. Thanks to [tomayac](https://github.com/tomayac) for the update ([#1](https://github.com/SysAdminDoc/BetterTTS/pull/1)).
+
 ## v0.25.2 (2026-09-12)
 
 ### Changed
